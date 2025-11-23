@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A9圖卡生成工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📸A9圖卡生成工具</h1>
+
+    <div class="container">
+
+        <div class="file-upload-section">
+            <h2>步驟 1: 選擇圖片製成A9圖卡 (目標尺寸: 高4cm;寬5cm)</h2>
+            <input type="file" id="file-upload" accept="image/*" multiple>
+            <p style="font-size: 0.9em; color: #666;">您可以選擇多張圖片進行批量處理。</p>
+        </div>
+
+        <div class="text-section">
+            <h2>步驟 2: 加入文字選項</h2>
+            <input type="text" id="text-input" placeholder="請輸入要添加的文字 (可選)">
+
+            <div class="font-control">
+                <label for="font-size-input">調整文字大小:</label>
+                <input type="number" id="font-size-input" value="50" min="10" max="100">
+            </div>
+            
+            <div class="process-buttons">
+                <button id="process-with-text-button" class="process-button">按下製作成A9圖卡(文字)</button>
+                <button id="process-without-text-button" class="process-button">按下製作成A9圖卡</button>
+            </div>
+        </div>
+        
+        <span id="status-message" class="status-message" style="display: none;"></span>
+
+        <div class="output-section">
+            <h2>結果與預覽</h2>
+            <div id="output-area" class="output-area">
+                </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
